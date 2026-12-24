@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="535" height="96" viewBox="0 0 535 96">
+<title>Discord — MirrorXnOx</title>
+<rect x="1" y="1" width="533" height="94" fill="#101311" stroke="#414835"/>
+<path fill="#bec499" d="M23 29L37 24L40 30H56L59 24L73 29Q84 47 81 61L66 69L60 61Q48 65 36 61L30 69L15 61Q12 47 23 29"/><g fill="#101311"><ellipse cx="36" cy="47" rx="5" ry="7"/><ellipse cx="60" cy="47" rx="5" ry="7"/></g>
+<text x="103" y="58" font-size="34" font-family="Georgia,serif" fill="#f4f4ee">Discord</text>
+<text x="264" y="56" font-size="24" font-family="monospace" fill="#bec499">MirrorXnOx</text>
+<path d="M471 60l28 -28m-27 0h27v27" fill="none" stroke="#bec499" stroke-width="3"/>
+</svg>

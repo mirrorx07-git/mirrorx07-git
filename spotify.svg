@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="535" height="96" viewBox="0 0 535 96">
+<title>Spotify — SATHISH</title>
+<rect x="1" y="1" width="533" height="94" fill="#101311" stroke="#414835"/>
+<circle cx="48" cy="47" r="29" fill="#bec499"/><path d="M29 40Q48 33 67 42M32 48Q49 43 64 50M35 56Q48 52 60 58" stroke="#111510" stroke-width="4" stroke-linecap="round" fill="none"/>
+<text x="103" y="58" font-size="34" font-family="Georgia,serif" fill="#f4f4ee">Spotify</text>
+<text x="264" y="56" font-size="24" font-family="monospace" fill="#bec499">SATHISH</text>
+<path d="M471 60l28 -28m-27 0h27v27" fill="none" stroke="#bec499" stroke-width="3"/>
+</svg>
