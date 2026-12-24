@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1100 100" width="1100" height="100">
+<defs><g id="cane"><path d="M0 -80 Q5 -20 0 42H27Q22 -20 27 -80 M0 46 Q4 120 0 175H27Q23 120 27 46 M0 179Q4 250 0 330H27Q23 250 27 179"/><path d="M-2 42l32 -2 -2 5 -29 1 M-2 175l32 -2 -2 5 -29 1"/></g><g id="twig"><path d="M0 0Q50 -42 153 -57Q54 -38 0 4M44 -25Q51 -67 93 -90Q74 -52 44 -25M62 -30Q99 -34 124 14Q110 11 62 -30M88 -41Q112 -82 177 -77Q143 -54 88 -41M125 -51Q166 -58 201 -24Q168 -21 125 -51M18 -9Q27 16 83 33Q61 1 18 -9"/></g></defs>
+<rect width="1100" height="100" fill="#0c0e0d"/>
+<g fill="#404836"><use xlink:href="#twig" transform="translate(-12 99) scale(1.3)"/><use xlink:href="#twig" transform="translate(1112 99) scale(-1.3 1.3)"/></g>
+<path d="M261 50H389M711 50H839" stroke="#71795d"/>
+<text x="550" y="58" text-anchor="middle" font-family="monospace" font-size="22" letter-spacing="3" fill="#c8ceaa">ALL PROJECTS ↗</text>
+</svg>
